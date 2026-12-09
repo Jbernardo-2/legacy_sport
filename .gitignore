@@ -1,0 +1,10 @@
+# Local and hosting configuration
+/config/config.php
+
+# Runtime uploads (keep original catalog images under assets/img)
+/assets/img/productos/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
